@@ -23,14 +23,14 @@
 
 <article lang="tr">
 <h1>Gizlilik Politikası</h1>
-<p class="muted">Yürürlük tarihi: 15 Aralık 2026</p>
-<p>Bu politika, iOS oyunu <b>Barnnect</b>'in ("oyun") hangi verileri işlediğini açıklar. Oyunda hesap yoktur; adını, e-posta adresini, telefon numaranı, konumunu, kişilerini ya da fotoğraflarını istemeyiz ve toplamayız.</p>
+<p class="muted">Yürürlük tarihi: 21 Aralık 2026</p>
+<p>Bu politika, iOS oyunu <b>Barnnect</b>'in ("oyun") hangi verileri işlediğini açıklar. Oyunda hesap yoktur; adını, e-posta adresini, telefon numaranı, kesin konumunu, kişilerini ya da fotoğraflarını istemeyiz ve toplamayız.</p>
 
 <h2>Veri sorumlusu</h2>
 <p>Gökberk Özcan, İstanbul, Türkiye · <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a></p>
 
 <h2>Cihazında kalan veriler</h2>
-<p>Oyun ilerlemen (açılan bölümler, yıldızlar, altın ve booster bakiyesi, ayarlar) ve oynadığın bölümlerin oyun istatistikleri (ör. kullanılan hamle, süre, puan) yalnızca cihazında saklanır. Bu bilgiler bizim sunucularımıza gönderilmez; bizim bir sunucumuz yoktur. Ayarlar'daki "Oyun verisini dışa aktar" düğmesi bu istatistikleri bir CSV dosyası olarak oluşturur; dosya yalnızca sen paylaşmayı seçersen cihazından çıkar. Uygulamayı sildiğinde bu veriler de silinir.</p>
+<p>Oyun kaydın (açılan bölümler, yıldızlar, altın ve booster bakiyesi, ayarlar) ve oynadığın bölümlerin ayrıntılı kaydı cihazında saklanır. Bizim bir sunucumuz yoktur. Oyunu nasıl oynadığına dair özet olaylar, aşağıda anlatıldığı gibi Google Firebase'e gönderilir. Ayarlar'daki "Oyun verisini dışa aktar" düğmesi cihazdaki ayrıntılı kaydı bir CSV dosyası olarak oluşturur; dosya yalnızca sen paylaşmayı seçersen cihazından çıkar. Uygulamayı sildiğinde bu veriler de silinir.</p>
 
 <h2>Reklamlar: Google AdMob</h2>
 <p>Oyun, reklam göstermek için Google AdMob'u ve Google'ın kullanıcı onayı aracını (UMP) kullanır.</p>
@@ -42,6 +42,18 @@
 <li><b>Ödüllü reklamlar</b> yalnızca sen izlemeyi seçtiğinde açılır.</li>
 </ul>
 <p>Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google, iş ortaklarının sitelerini veya uygulamalarını kullandığınızda verileri nasıl kullanır</a>.</p>
+
+<h2>Kullanım istatistikleri ve çökme raporları: Google Firebase</h2>
+<p>Oyunu dengelemek, hataları bulmak ve düzeltmek için Google'ın Firebase Analytics ve Firebase Crashlytics hizmetlerini kullanırız.</p>
+<ul>
+<li><b>Firebase Analytics:</b> oyundaki olaylar (ör. başlanan ve biten bölümler, sonuç, puan, süre, kullanılan güçlendiriciler, izlenen ödüllü reklamlar, mağaza ve etkinlik pencereleri, satın alınan ürün ve tutarı); ulaştığın en ileri bölüm, toplam yıldız, satın alma yapıp yapmadığın; uygulama kimliği, rastgele oyuncu kimliğin, cihaz modeli, iOS ve uygulama sürümü, dil ve IP adresinden çıkarılan yaklaşık konum (ülke/şehir).</li>
+<li><b>Firebase Crashlytics:</b> oyun çöktüğünde ya da önemli bir hata olduğunda hata kaydı, cihaz modeli, iOS ve uygulama sürümü, açık ekran ve bölüm, çökmeden önceki son oyun olayları ve rastgele oyuncu kimliğin.</li>
+<li><b>Reklam kimliği (IDFA):</b> Firebase Analytics bunu yalnızca ATT penceresinde izin verirsen kullanır.</li>
+<li><b>Onay:</b> AB/AEA, Birleşik Krallık ve İsviçre'de Firebase Analytics yalnızca onay formunda izin verirsen çalışır; seçimini Mağaza ekranındaki "Gizlilik seçenekleri" ile değiştirebilirsin. Çökme raporları oyunun düzgün çalışması için meşru menfaatimize dayanır.</li>
+<li><b>Kapatma:</b> nerede olursan ol, Ayarlar &gt; "Kullanım ve çökme verisi paylaş" anahtarıyla ikisini de kapatabilirsin.</li>
+<li><b>Saklama:</b> kullanıcı düzeyindeki Analytics verisi en çok 14 ay, çökme raporları 90 gün saklanır. Kimseyi tanımlamayan toplu istatistikler daha uzun tutulabilir.</li>
+</ul>
+<p>Ayrıntılar: <a href="https://firebase.google.com/support/privacy">Firebase'de gizlilik ve güvenlik</a> · <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
 
 <h2>Satın almalar: Apple ve RevenueCat</h2>
 <ul>
@@ -55,12 +67,12 @@
 <h2>Verilerin saklanması ve silinmesi</h2>
 <ul>
 <li>Cihazındaki oyun verisi: uygulamayı silmen yeterlidir.</li>
-<li>RevenueCat kaydı: <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a> adresine yaz ve oyuncu kimliğini ekle (Ayarlar &gt; "Oyun verisini dışa aktar" dosyasındaki <code>oyuncu_id</code> sütunu). Kaydı 30 gün içinde sileriz.</li>
+<li>RevenueCat ve Firebase kayıtları: <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a> adresine yaz ve oyuncu kimliğini ekle (Ayarlar &gt; "Oyun verisini dışa aktar" dosyasındaki <code>oyuncu_id</code> sütunu). Kayıtları 30 gün içinde sileriz.</li>
 <li>Google reklam verisi: iPhone'da Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden izni geri alabilir, Google'ın araçlarıyla verilerini yönetebilirsin.</li>
 </ul>
 
 <h2>KVKK ve GDPR kapsamındaki hakların</h2>
-<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve AB Genel Veri Koruma Tüzüğü (GDPR) kapsamında; verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme, işlemenin kısıtlanmasını ve verilerinin taşınmasını isteme ve onayını geri alma haklarına sahipsin. Taleplerini <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a> adresine iletebilirsin; en geç 30 gün içinde yanıtlarız. Ayrıca Kişisel Verileri Koruma Kurumu'na ya da bulunduğun ülkenin veri koruma otoritesine şikâyette bulunabilirsin. Reklam verisi onayına dayanır (GDPR m. 6/1-a); satın alma kaydı sözleşmenin ifası ve meşru menfaate dayanır (m. 6/1-b, f).</p>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve AB Genel Veri Koruma Tüzüğü (GDPR) kapsamında; verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme, işlemenin kısıtlanmasını ve verilerinin taşınmasını isteme ve onayını geri alma haklarına sahipsin. Taleplerini <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a> adresine iletebilirsin; en geç 30 gün içinde yanıtlarız. Ayrıca Kişisel Verileri Koruma Kurumu'na ya da bulunduğun ülkenin veri koruma otoritesine şikâyette bulunabilirsin. Reklam verisi ve kullanım istatistikleri onayına (GDPR m. 6/1-a), çökme raporları meşru menfaate (m. 6/1-f) dayanır; satın alma kaydı sözleşmenin ifası ve meşru menfaate dayanır (m. 6/1-b, f).</p>
 
 <h2>Yurt dışına aktarım</h2>
 <p>Google ve RevenueCat verileri ABD dahil başka ülkelerdeki sunucularda işleyebilir. Bu hizmet sağlayıcılar kendi politikalarında açıklanan güvenceleri (ör. AB Standart Sözleşme Maddeleri) uygular.</p>
@@ -74,14 +86,14 @@
 
 <article lang="en">
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: December 15, 2026</p>
-<p>This policy explains what data the iOS game <b>Barnnect</b> (the "game") processes. The game has no accounts; we do not ask for or collect your name, email address, phone number, location, contacts or photos.</p>
+<p class="muted">Effective date: December 21, 2026</p>
+<p>This policy explains what data the iOS game <b>Barnnect</b> (the "game") processes. The game has no accounts; we do not ask for or collect your name, email address, phone number, precise location, contacts or photos.</p>
 
 <h2>Data controller</h2>
 <p>Gökberk Özcan, Istanbul, Türkiye · <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a></p>
 
 <h2>Data that stays on your device</h2>
-<p>Your game progress (unlocked levels, stars, coin and booster balance, settings) and gameplay statistics for the levels you play (e.g. moves used, duration, score) are stored only on your device. They are not sent to our servers; we do not run any servers. The "Export game data" button in Settings creates a CSV file with these statistics; the file leaves your device only if you choose to share it. Deleting the app deletes this data.</p>
+<p>Your save (unlocked levels, stars, coin and booster balance, settings) and a detailed record of the levels you play are stored on your device. We do not run any servers. Summary events about how you play are sent to Google Firebase as described below. The "Export game data" button in Settings creates a CSV file with the detailed on-device record; the file leaves your device only if you choose to share it. Deleting the app deletes this data.</p>
 
 <h2>Advertising: Google AdMob</h2>
 <p>The game uses Google AdMob to show ads and Google's User Messaging Platform (UMP) to collect consent.</p>
@@ -93,6 +105,18 @@
 <li><b>Rewarded ads</b> play only when you choose to watch them.</li>
 </ul>
 <p>How Google uses data: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+
+<h2>Usage statistics and crash reports: Google Firebase</h2>
+<p>We use Google's Firebase Analytics and Firebase Crashlytics to balance the game and to find and fix problems.</p>
+<ul>
+<li><b>Firebase Analytics:</b> in-game events (e.g. levels started and finished, result, score, duration, boosters used, rewarded ads watched, store and event windows opened, product purchased and its price); the highest level you reached, total stars and whether you made a purchase; an app identifier, your random player ID, device model, iOS and app version, language, and approximate location (country/city) derived from your IP address.</li>
+<li><b>Firebase Crashlytics:</b> when the game crashes or a serious error occurs, the error trace, device model, iOS and app version, the open screen and level, the last game events before the crash, and your random player ID.</li>
+<li><b>Advertising identifier (IDFA):</b> Firebase Analytics uses it only if you allow tracking in the ATT prompt.</li>
+<li><b>Consent:</b> in the EU/EEA, the UK and Switzerland, Firebase Analytics runs only if you allow it in the consent form; you can change your choice with "Privacy options" in the Shop. Crash reports rely on our legitimate interest in keeping the game working.</li>
+<li><b>Turning it off:</b> wherever you are, you can switch both off with Settings &gt; "Share usage and crash data".</li>
+<li><b>Retention:</b> user-level Analytics data is kept for up to 14 months and crash reports for 90 days. Aggregated statistics that do not identify anyone may be kept longer.</li>
+</ul>
+<p>Details: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>Purchases: Apple and RevenueCat</h2>
 <ul>
@@ -106,12 +130,12 @@
 <h2>Retention and deletion</h2>
 <ul>
 <li>Game data on your device: simply delete the app.</li>
-<li>RevenueCat record: email <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a> with your player ID (the <code>oyuncu_id</code> column in the file from Settings &gt; "Export game data"). We delete the record within 30 days.</li>
+<li>RevenueCat and Firebase records: email <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a> with your player ID (the <code>oyuncu_id</code> column in the file from Settings &gt; "Export game data"). We delete the records within 30 days.</li>
 <li>Google advertising data: you can withdraw tracking permission in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking and manage your data with Google's tools.</li>
 </ul>
 
 <h2>Your rights (GDPR and KVKK)</h2>
-<p>Under the EU General Data Protection Regulation (GDPR) and Türkiye's Personal Data Protection Law No. 6698 (KVKK), you have the right to know whether your data is processed, to access it, to have it corrected or erased, to object to or restrict processing, to data portability and to withdraw consent. Send requests to <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a>; we reply within 30 days. You may also complain to your local data protection authority (in Türkiye, the Personal Data Protection Authority). Advertising data relies on your consent (GDPR Art. 6(1)(a)); purchase records rely on performance of a contract and legitimate interest (Art. 6(1)(b), (f)).</p>
+<p>Under the EU General Data Protection Regulation (GDPR) and Türkiye's Personal Data Protection Law No. 6698 (KVKK), you have the right to know whether your data is processed, to access it, to have it corrected or erased, to object to or restrict processing, to data portability and to withdraw consent. Send requests to <a href="mailto:barnnect.support@gmail.com">barnnect.support@gmail.com</a>; we reply within 30 days. You may also complain to your local data protection authority (in Türkiye, the Personal Data Protection Authority). Advertising data and usage statistics rely on your consent (GDPR Art. 6(1)(a)); crash reports rely on legitimate interest (Art. 6(1)(f)); purchase records rely on performance of a contract and legitimate interest (Art. 6(1)(b), (f)).</p>
 
 <h2>International transfers</h2>
 <p>Google and RevenueCat may process data on servers in other countries, including the United States, under the safeguards described in their policies (e.g. EU Standard Contractual Clauses).</p>
